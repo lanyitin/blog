@@ -3,9 +3,9 @@
 	"description": "Personal website and blog, built with Astro and hosted on GitHub Pages.",
 	"dependencies": {
 		"@astrojs/mdx": "^7.0.8",
-		"@astrojs/rss": "^4.0.19",
-		"@astrojs/sitemap": "^3.7.3",
-		"astro": "^7.2.9"
+		"@astrojs/rss": "^4.0.20",
+		"@astrojs/sitemap": "^3.7.7",
+		"astro": "^7.4.14"
 	},
 	"devDependencies": {
 		"typescript": "7.0.2"
